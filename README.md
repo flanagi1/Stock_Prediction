@@ -1,0 +1,1 @@
+An interactive Python dashboard for analyzing stock performance, revenue trends, and forecasting future stock prices. Built with Streamlit, yFinance, BeautifulSoup, Pandas, Matplotlib, and scikit-learn.
